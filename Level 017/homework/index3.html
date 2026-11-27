@@ -1,0 +1,30 @@
+<!--5) შექმენით ფორმა, რომელშიც მომხმარებელი Radio Button-ების გამოყენებით აირჩევს სქესს, ხოლო Checkbox-ის გამოყენებით დაეთანხმება წესებსა და პირობებს. გამოიყენეთ 'name', 'value' და 'required' ატრიბუტები ისე, რომ მომხმარებელმა არჩევანის გაკეთებისა და პირობებზე დათანხმების გარეშე ფორმის გაგზავნა ვერ შეძლოს.-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form>
+    <p>აირჩიეთ სქესი:</p>
+
+    <input type="radio" id="male" name="gender" value="male" required>
+    <label for="male">მამრობითი</label>
+
+    <input type="radio" id="female" name="gender" value="female" required>
+    <label for="female">მდედრობითი</label>
+
+    <br><br>
+
+    <input type="checkbox" id="terms" name="terms" value="agreed" required>
+    <label for="terms">ვეთანხმები წესებსა და პირობებს</label>
+
+    <br><br>
+
+    <input type="submit" value="გაგზავნა">
+</form>
+</body>
+</html>

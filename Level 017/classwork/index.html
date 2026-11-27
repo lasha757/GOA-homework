@@ -1,0 +1,41 @@
+<!--1) შექმენით ჰაკათონის სარეგისტრაციო გვერდზე, რომელზეც დაამატეთ სურათსაც, სათაურსაც და მისცემთ ოფიციალურ სახეს. ფორმაში უნდა იყოს კითხვები ყავს თუ არა მონაწილეს უკვე გუნდი, რამდენ წევრიანი, აქვს თუ არა გამოცდილება და მსგავსი შეკითხვები. მინიუმ იყოს 6 input. ყველას უნდა ქონდეს label, for, id ატრიბუტების საშვალებით დააკვშირეთ და name, value ატრუტებიც აუცილებელია-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>hakaton</title>
+</head>
+<body>
+    <h1>hakaton</h1>
+    <h2>registration page</h2>
+    <img src="images.jpg" width="200" height="200">
+    <form>
+        <label id="frnm">fisrt_name</label>
+        <input  for="frnm"  type="text" name="first_name" value="" required>
+        <br><br>
+        <label id="scnm">last_name</label>
+        <input  for="scnm"  type="text" name="last_name" value="" required>
+        <br><br>
+        <label id="gmail">gmail</label>
+        <input  for="gmail" type="email" name="gmail" value="" required>
+        <br><br>
+        <input type="submit" required>
+        <input type="reset" required>
+        <p>გყავს თუ არა გუნდი</p>
+        <label id="yes">კი</label>
+        <input  for="yes" type="checkbox" value="no" name="კი" required >
+        <label id="no">არა</label>
+        <input for="no" type="checkbox" value="no" name="არა" required>
+        <p>გაქვს თუ არა გამოცდილება</p>
+        <label id="yep">კი</label>
+        <input  for="yep" type="checkbox" value="yep" name="კი"  required>
+        <label id="nop">არა</label>
+        <input for="nop" type="checkbox" value="nop" name="არა" required>
+        <br><br>
+        <label id="number">რამდენი კაცისგან შედგება შენი გუნდი</label>
+        <input for="number" type="number" name="number" value="5" required>
+    </form>
+</body>
+</html>
