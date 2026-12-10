@@ -1,0 +1,65 @@
+<!--4) შექმენით თქვენი პორტფოლიოს საიტი, რომელზეც მოცემული იქნება თქვენს შესახებ ინფორმაცია და სურათები, თქვენი შესრულებული პროექტები და ცოდნა პროგრამირებაში. დაიცავით page layout (საიტის განლაგების პრინციპი რომლის თანახმად body თეგი იყოფა 3 ნაწილად: header, main, footer) ასევე ახსენით რა არის page layout კომენატრების საშვალებით, გამოიყენეთ ყველაფერი რაც აქამდე ისწავლეთ-->
+
+<!--page_layout საჭიროა იმისათვის კოდის დამწერმა წინასწარ იცოდე სად რა უნდა ჩაწეროს ამისათვის გამოიყენება სამი მნიშვნეოვანი თეგი
+პირველია <header>  მეორეა<main> და მესამეა <footer> პირველში ვწერთ შესავალს მაგალითად სათაურს <h1><h2> და ასე შემდეგ მეორეში ვწერთ მთავარ 
+სათქმელს და ამისთვის საჭიროა <P> <img> <video> და ა.შ ხოლო მესამე უკვე არის დამამთავრებელი სადაც შეგვიძლია ჩავწერთ ამ გვერდის შემქმნელის სახელი გვარი მაილი და ასე შემგეგ -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>information</title>
+</head>
+<body style="background-color: aqua;">
+    <header>
+        <nav>
+            <ul>
+                <li><a href="#skillss"> My Programming Skills</a></li>
+                <li><a href="#information">information about me</a></li>
+                <li><a href="#end">End</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1 id="skillss">My Programming Skills</h1>
+        <p>Hi everyone my name is lasha grigalashvili i'm Beginner Developer and a Programming Student at GOA (Goal-Oriented Academy) So far</p>
+        <p>i have completed 21 lessons and learned the fundamentals of Python and  HTML</p>
+        <p>i really like GOA and if you want to study web development or game development </p>
+        <p>GOA (Goal-Oriented academy) is the best choice</p>
+        <p>during this time i also writted lot of code and create many web_page this is a few in my project </p>
+        <video controls width="200" height="150">
+            <source src="6a69af91-eea7-4f2a-97d4-07c9bdcb07f4.mp4" type="video/mp4">
+            <source src="6a69af91-eea7-4f2a-97d4-07c9bdcb07f4.mp4" type="video/mkv">
+            <source src="6a69af91-eea7-4f2a-97d4-07c9bdcb07f4.mp4" type="video/mov">
+        </video>
+        <video controls height="150" width="200" >
+            <source src="104a33e1-32d6-446f-ab30-a0dd9edc05d0.mp4" type="video/mp4">
+            <source src="104a33e1-32d6-446f-ab30-a0dd9edc05d0.mp4" type="video/mov">
+            <source src="104a33e1-32d6-446f-ab30-a0dd9edc05d0.mp4" type="video/mkv">
+        </video>
+        <video controls height="150" width="200">
+            <source src="f530058e-a67f-45db-9ac4-e884eb9b69dc.mp4" type="video/mp4">
+            <source src="f530058e-a67f-45db-9ac4-e884eb9b69dc.mp4" type="video/mkv">
+            <source src="f530058e-a67f-45db-9ac4-e884eb9b69dc.mp4" type="video/mov">
+        </video>
+        <br><br><br>
+        <h2 id="information">information about me</h2>
+        <p>in person i'am very friendly,funny and sometimes lazy boy but i really love Working out and learning programming </p>
+        <p> i'm not just web developer also i'm boxer and both relly enjoy me </p>
+        <p>i also have 8 family members in house grandparents, mom, dad, two sister and one brother</p>
+        <img src="476355860_8863244910469095_3702244546234946213_n.jpg" height="200" width="200">
+    </main>
+    <br><br><br>
+    <footer>
+        <h1 id="end">End</h1>
+        <p>this is everything about me and my skills</p>
+        <p>you can contact me:</p>
+        <ul>
+            <li>tel:555-00-88-33</li>
+            <li>gmail:programmer@gmail.com</li>
+        </ul>
+        <a href="#"><button>back to top</button></a>
+    </footer>
+</body>
+</html>
